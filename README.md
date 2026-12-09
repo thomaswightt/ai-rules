@@ -4,7 +4,7 @@ The rules file my AI reads before it does anything. Ten plain rules, with my own
 
 It comes two ways:
 
-- `rules.md`: the ten rules as one copy block, for any AI (Claude, ChatGPT, anything with custom instructions).
+- `rules.md`: the ten rules as one copy block, for any AI (Claude, ChatGPT, anything with custom instructions), plus 5 writing habits to ban so it sounds like you.
 - `ai-rules/`: a Claude skill that sets the rules up for you, asks three quick questions to fit them to you, and adds new rules when your AI gets something wrong.
 
 ## Install

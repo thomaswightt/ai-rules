@@ -17,6 +17,20 @@ These are my rules. Follow them on every task.
 10. When I correct you, write the rule down and follow it next time.
 ```
 
+## 5 things to ban so it sounds like you
+
+If your AI writes for you (emails, posts, captions), these 5 habits are what give it away. Paste this block under your rules.
+
+```
+When you write for me, never use these:
+1. Long dashes. Use a full stop or a comma instead.
+2. "It's not this, it's that" lines.
+3. Lists of three just for rhythm, like "fast, simple and powerful".
+4. Arrows or slashes standing in for words.
+5. Warm up lines like "Great question" or "Here's the thing". Start with the answer.
+Before you show me a draft, check it for all five.
+```
+
 ## Where to paste it
 
 - **Claude (browser or app):** open a Project and paste it into the project instructions. For every chat, paste it into your personal preferences in Settings.
