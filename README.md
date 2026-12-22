@@ -17,7 +17,7 @@ Install this skill for me: https://github.com/thomaswightt/ai-rules
 
 Or copy the `ai-rules` folder into `~/.claude/skills/` yourself.
 
-**Claude in the browser or desktop app.** Download [ai-rules.zip](https://github.com/thomaswightt/ai-rules/releases/latest/download/ai-rules.zip), then open Settings, Capabilities, Skills and upload it. (Menu names can move. Look for Skills in Settings.)
+**Claude in the browser or desktop app.** Download [ai-rules.zip](https://github.com/thomaswightt/ai-rules/releases/latest/download/ai-rules.zip), then go to [claude.ai/plugins](https://claude.ai/plugins), click Add, then Upload plugin, and pick the ZIP. If your sidebar still says Customize, open Customize, then Skills, and upload it there. (Menu names can move.)
 
 **ChatGPT, or no skills.** Open `rules.md`, copy the block and paste it into your custom instructions.
 
